@@ -14,9 +14,10 @@ export default function App() {
       >
         Go to Onboarding
       </Link>
-      <Link href="/(auth)/sign_in" className="mt-4 rounded p-4">
+      {/* <Link href="/(auth)/sign_in" className="mt-4 rounded p-4">
         Sign In
       </Link>
+      */}
 
       <Link
         href="/subscriptions/spotify"
